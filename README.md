@@ -6,8 +6,9 @@ A web app to help people solve crosswords, by finding anagrams and words that fi
 Each step of the build is explained in `docs`:
 
 1. [The word list](docs/01-word-list.md)
+2. [The search API](docs/02-search-api.md), including how to run it
 
-Run the tests with `npm test`.
+Run the tests with `python -m pytest` (search API) and `npm test` (word list).
 
 ## Licence
 
